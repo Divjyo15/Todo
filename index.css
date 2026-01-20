@@ -1,0 +1,41 @@
+body {
+    background-color: darkslateblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    max-width: 400px;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    color: black;
+    text-align: center;
+}
+
+#todo-input {
+    width: 70%;
+    padding: 8px;
+}
+
+#add-todo-btn {
+    padding: 8px 12px;
+    margin-left: 5px;
+}
+.delete-btn {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.delete-btn:hover {
+    transform: scale(1.2);
+}
+
